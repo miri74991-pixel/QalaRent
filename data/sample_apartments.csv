@@ -1,0 +1,7 @@
+listing_id,district,rooms,area_m2,building_year,building_class,renovation,monthly_rent_kzt
+DEMO-001,Yesil,1,40,2020,Comfort,Good,220000
+DEMO-002,Yesil,2,65,2022,Business,Good,320000
+DEMO-003,Almaty,1,35,2015,Economy,Basic,150000
+DEMO-004,Saryarka,2,55,2018,Comfort,Good,210000
+DEMO-005,Nura,1,42,2023,Business,Designer,250000
+DEMO-006,Baikonyr,2,58,2012,Comfort,Good,190000
